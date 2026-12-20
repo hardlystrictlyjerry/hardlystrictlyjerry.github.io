@@ -6,6 +6,9 @@ title: "Posters"
 
 <figure style="padding-top: 20px; width: 75%" class="align-center">
 
+<h1>November 14, 2026</h1>
+<img src="{{ site.url }}{{ site.baseurl }}/assets/images/posters/poster-2026-11-14.png" alt="">
+
 <h1>June 19, 2026</h1>
 <img src="{{ site.url }}{{ site.baseurl }}/assets/images/posters/poster-2026-06-19.jpg" alt="">
 
